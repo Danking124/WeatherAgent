@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from datetime import datetime, date, timedelta
 from typing import Callable, Optional, Tuple
-from logger import logger
+from static.logger import logger
 import json
 import time
-import config
+import config_loader as config
 
 import requests
 from pydantic import BaseModel, Field, ValidationError

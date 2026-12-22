@@ -1,0 +1,11 @@
+# Streamlit Cloud / local web entry
+streamlit==1.69.0
+
+# Core weather + outfit agent
+requests==2.34.2
+pydantic==2.14.3
+
+# Analysis and Excel export helpers in weather_agent/
+pandas==3.1.1
+numpy==2.5.5
+openpyxl==3.1.5
