@@ -1,5 +1,5 @@
 
-from main import main
+from weather_agent.agent import main
 
 # 边界和对抗用例
 raw_list1 = [
